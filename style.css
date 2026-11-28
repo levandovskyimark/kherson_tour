@@ -1,0 +1,546 @@
+* {
+    box sizing: border-box; 
+    marging:  0; 
+    padding:  0; 
+}
+/* Загальні стилі */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Блокове відображення семантичних елементів */
+main,
+article,
+aside {
+    display: block;
+}
+
+/* Шапка сайту */
+#main-header {
+    background-color: #164e63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Головне зображення */
+#main-header img {
+    width: 100%;
+    max-width: 900px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Головний заголовок */
+#page-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+/* Основний вміст */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Заголовки розділів */
+.section-title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #164e63;
+    text-align: left;
+    border-bottom: 2px solid #0e7490;
+    padding-bottom: 8px;
+}
+
+/* Вступний абзац */
+.intro {
+    font-size: 18px;
+    font-style: italic;
+    color: #475569;
+}
+
+/* Виділений текст */
+strong {
+    color: #c2410c;
+    background-color: #ffedd5;
+}
+
+/* Курсивний текст */
+em {
+    color: #0e7490;
+    font-weight: bold;
+}
+
+/* Акцентна примітка */
+.highlight {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 12px;
+    border-left: 5px solid #f59e0b;
+    border-radius: 5px;
+}
+
+/* Зображення в розділах */
+section img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Списки */
+ul {
+    list-style-type: square;
+    color: #334155;
+}
+
+ol {
+    list-style-type: decimal;
+    color: #334155;
+}
+
+li {
+    margin-bottom: 8px;
+}
+container
+/* Посилання */
+a {
+    color: #0e7490;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Плавне прокручування сторінки */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+/* Основні налаштування сторінки */
+body {
+    margin: 0;
+    padding-top: 100px;
+    font-family: Arial, sans-serif;
+}
+
+/* Фіксована навігаційна шапка */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Контейнер шапки */
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+/* Назва сайту */
+.logo {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Навігаційне меню */
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+/* Наведення на посилання */
+a:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+/* Стилізація блоків-карток */
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+/* Таблиця */
+/* Стилізація таблиці */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background-color: #164e63;
+    color: white;
+}
+
+
+tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+/* Нижня частина сторінки */
+footer {
+    background-color: #164e63;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+/* Адаптація для телефонів */
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #page-title {
+        font-size: 28px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    } 
+
+    #main-header img {
+        height: 220px;
+    }
+}
+/* Сітка галереї зображень */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* Налаштування зображень у галереї */
+.grid-gallery img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Адаптивна сітка */
+@media (max-width: 768px) {
+    .grid-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Однакові відступи для всіх секцій */
+section {
+    padding: 50px 30px;
+}
+
+/* Непарні секції */
+section:nth-of-type(odd) {
+    background-color: #ffffff;
+}
+
+/* Парні секції */
+section:nth-of-type(even) {
+    background-color: #f1f3f5;
+}
+
+/* Заголовки секцій */
+section h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* Кнопка повернення нагору */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2c3e50;
+    color: white;
+
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1001;
+
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Ефект при наведенні */
+.back-to-top:hover {
+    background-color: #e74c3c;
+    transform: translateY(-5px);
+}
+
+/* Довідковий блок */
+.info-block {
+    background-color: #eaf2f8;
+    border-left: 5px solid #3498db;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Курсивний текст у цікавому факті */
+.info-block p {
+    font-style: italic;
+}
+
+.info-block h3 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.info-block p {
+    line-height: 1.6;
+}
+
+/* Картка форми зворотного зв'язку */
+form {
+    display: block;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Мітки над полями */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* Поля введення, список та текстова область */
+form input:not([type="radio"]):not([type="checkbox"]),
+form select,
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* Підсвічування поля під час фокусу */
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Кнопка відправлення */
+form button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Ефект при наведенні на кнопку */
+form button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* Градієнтний фон вступної Hero-секції */
+#hero,
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        #14532d 0%,
+        #166534 50%,
+        #15803d 100%
+    );
+    color: #ffffff;
+}
+
+/* Радіальний градієнт інформаційного блоку */
+.info-block,
+.card {
+    background: radial-gradient(
+        circle at top left,
+        #f0fdf4,
+        #dcfce7
+    );
+}
+
+/* Градієнт основної кнопки */
+form button[type="submit"] {
+    background-image: linear-gradient(
+        to right,
+        #166534,
+        #22c55e
+    );
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    transition: background-image 0.3s ease;
+}
+/* Плавні переходи для посилань меню */
+header nav a {
+    display: inline-block;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Плавні переходи для кнопок */
+button {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Плавні переходи для плаваючої кнопки */
+.btn-top {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Плавні переходи для карток */
+.card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Плавний перехід для карток */
+.card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Ефект ширяння при наведенні */
+.card:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+/* Сітка фотогалереї */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Контейнер кожної фотографії */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Початковий стан фотографії */
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease-out;
+}
+
+/* Збільшення при наведенні */
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* Адаптація для планшетів і телефонів */
+@media (max-width: 768px) {
+    .grid-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+}
